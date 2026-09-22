@@ -23,10 +23,12 @@ Staff / Senior Java Engineer with **10+ years of experience** specializing in ar
 
 ---
 
-### 🛠️ Featured SaaS Repositories
-1. **[saas-multi-tenant-starter]** - A production-ready Spring Boot starter for dynamic schema-per-tenant isolation using Hibernate.
-2. **[distributed-api-throttler]** - A highly configurable token-bucket rate limiter built with Java, and Redis.
-3. **[event-driven-billing-pipeline]** - An idempotent, transactional event consumer for real-time subscription and billing sync via Kafka.
+### 🛠️ Featured SaaS Repositories  ( The Development and Improvements are in continuous Progress )
+
+1. **[sb-aws-example]** - The goal of this repository  is to prove technical feasibility ie,Proof of Concept (POC)  before committing to full-scale development.
+2. **[stock-trading]** - The goal of this repository  to give the demonstration of Stock Trading  (BUY,SELL) .
+3. **[sb-programing]** - Yet to Publish , Repository about DSA Programing Examples and others.
+       
 
 ---
 
