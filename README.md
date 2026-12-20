@@ -23,13 +23,18 @@ Staff / Senior Java Engineer with **10+ years of experience** specializing in ar
 
 ---
 
+### 🛠️ Featured  Repositories Demonstrated the POC's related MS-Design Patterns, services are containerize With Docker Deployed and Tested in Kubernetes , Also Deployed and Tested  in AWS -EKS ( Auto Scaling , Load Balancing , etc ) 
+1. **[sb-gateway-service]** -Implementation POC for API Gateway  , Routing , Load Balancing , Circuit Breaker ETC.
+2. **[sb-eureka-service]** -Implementation POC for Service Registry/ Discovery 
+3. **[sb-auth-service]** -Implementation POC centralized Authentication ( JWT , Database Stored users ) 
+4. **[sb-aws-service-1 ]** -Implementation POC for  general CRUD Api's for Demonstrations,
+5. **[sb-aws-service-2]** -Implementation POC for AWS (S3, SQS, SNS ) and others ,  
+   
 ### 🛠️ Featured SaaS Repositories  ( The Development and Improvements are in continuous Progress )
 
-1. **[sb-aws-example]** - The goal of this repository  is to prove technical feasibility ie,Proof of Concept (POC)  before committing to full-scale development.
-2. **[stock-trading]** - The goal of this repository  to give the demonstration of Stock Trading  (BUY,SELL) .
-3. **[sb-programing]** - Yet to Publish , Repository about DSA Programing Examples and others.
-       
-
+6. **[sb-aws-example]** - The goal of this repository  is to prove technical feasibility ie,Proof of Concept (POC)  before committing to full-scale development.
+7. **[stock-trading]** - The goal of this repository  to give the demonstration of Stock Trading  (BUY,SELL) .
+8. **[sb-programing]** - Yet to Publish , Repository about DSA Programing Examples and others.
 ---
 
 ### 📫 Connect With Me
